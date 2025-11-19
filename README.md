@@ -1,4 +1,4 @@
-# 🖼 NFT Recommendation System
+# NFT Recommendation System
 
 A semantic search–based recommendation system for NFTs using **Sentence Transformers** and **Cosine Similarity**.  
 This project is based on my research paper **"Enhancing NFT Discovery using Sentence Transformers and Cosine Similarity"**,  
@@ -6,7 +6,7 @@ which won the **🏅 Best Paper Award at IESS 2025** and was published in the *I
 
 ---
 
-## 🚀 Features
+##  Features
 
 - **Semantic Search**: Understands meaning, not just keywords.
 - **Embedding Models**: Uses Sentence Transformers for high-quality vector representations.
@@ -29,7 +29,7 @@ nft-recommendation-system/
 ├── README.md
 ├── LICENSE
 
-## 📜 Publication
+##  Publication
 
 Paper Title: Enhancing NFT Discovery using Sentence Transformers and Cosine Similarity: A Deep Learning Approach
 Award: 🏅 Best Paper Award – IESS 2025
@@ -61,9 +61,9 @@ Sahil Parasar
 
 📧 sahilparasar0001@gmail.com
 
-🔗 LinkedIn
+🔗 https://linkedin.com/in/sahilp4  
 
-🐙 GitHub
+
 
 
 
